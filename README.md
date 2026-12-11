@@ -1,4 +1,4 @@
-# Cloud Gateway 卡拉 OK
+# 卡拉 OK
 
 網頁版卡拉 OK：YouTube 歌單當音源、歌詞逐字延伸跟唱、一個連結分享給親友。
 
