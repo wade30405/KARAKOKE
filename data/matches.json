@@ -1,5 +1,1014 @@
 {
   "說明": "由 GitHub Actions 自動產生，請勿手動修改；要修正請改 overrides.json。只存歌詞庫編號，不存歌詞全文。",
-  "updatedAt": null,
-  "songs": {}
+  "updatedAt": "2026-12-22T07:02:49.546Z",
+  "songs": {
+    "sJRPPUr1yic": {
+      "title": "Arcade Fire - Wake Up (Official Audio)",
+      "author": "Arcade Fire",
+      "duration": 334,
+      "lrclibId": 16162959,
+      "match": "Arcade Fire - Wake Up (Official Audio) — Arcade Fire",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "iYYRH4apXDo": {
+      "title": "David Bowie - Space Oddity (Official Video)",
+      "author": "David Bowie",
+      "duration": 305,
+      "lrclibId": 33531995,
+      "match": "Space Oddity — David Bowie",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "ghb6eDopW8I": {
+      "title": "Of Monsters and Men - Little Talks",
+      "author": "Of Monsters and Men",
+      "duration": 255,
+      "lrclibId": 15857313,
+      "match": "Of Monsters and Men - Little Talks — Of Monsters and Men",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "KCyk5j8cDyM": {
+      "title": "千と千尋の神隠し「いつも何度でも」歌：ザ ブリーズ アドベンチャーズ 【The Breeze Adventures】 Always With Me",
+      "author": "samonpromotion",
+      "duration": 264,
+      "lrclibId": 7306807,
+      "match": "いつも何度でも — Meja",
+      "score": 37,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "-6w_opp7Doo": {
+      "title": "『竜とそばかすの姫』Belle MVメドレー",
+      "author": "Belle  Official  YouTube Channel",
+      "duration": 310,
+      "lrclibId": 12316931,
+      "match": "心のそばに — Belle",
+      "score": 48,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "xd3yDOcAW1Y": {
+      "title": "鳥肌立つほど素敵！女子アカペラ映像",
+      "author": "Perfect Pitch",
+      "duration": 213,
+      "lrclibId": null,
+      "match": null,
+      "score": 0,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "Pu7-fcWOwSQ": {
+      "title": "【鳥肌注意】サビのアレンジがやばい！！ジブリの名曲「君をのせて」",
+      "author": "音たりお 〈ontario〉",
+      "duration": 233,
+      "lrclibId": 8145389,
+      "match": "君をのせて — ELISA",
+      "score": 35,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "uo3pN3gcA8s": {
+      "title": "日本東京街頭日語版《海闊天空》，女孩開始不知道他是中國人，後來一唱粵語直接淚奔 超好聽Live",
+      "author": "ChocolateMale",
+      "duration": 327,
+      "lrclibId": 18238243,
+      "match": "海闊天空 — Beyond",
+      "score": 74,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "ng08QQvjV0U": {
+      "title": "YOASOBI「群青」(with 大阪桐蔭高等学校吹奏楽部) from UT × YOASOBI『SING YOUR WORLD』",
+      "author": "YOASOBI和Echoes",
+      "duration": 287,
+      "lrclibId": 21800356,
+      "match": "群青 — YOASOBI",
+      "score": 52,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "AabAbM_Lmuo": {
+      "title": "中島美嘉 - 僕が死のうと思ったのは / THE FIRST TAKE",
+      "author": "THE FIRST TAKE",
+      "duration": 455,
+      "lrclibId": 34953155,
+      "match": "僕が死のうと思ったのは — 中島美嘉",
+      "score": 35,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "ZjJ-_rzTPwE": {
+      "title": "硬核演唱！《銀の龍の背に乗って》“来！起飞吧”",
+      "author": "咻咻满",
+      "duration": 373,
+      "lrclibId": 23298693,
+      "match": "銀の龍の背に乗って — 中岛美雪",
+      "score": 79,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "Je6r_DqkPqU": {
+      "title": "《孤勇者》前方核能！谁说女生不适合唱这歌？",
+      "author": "咻咻满",
+      "duration": 257,
+      "lrclibId": 5887572,
+      "match": "孤勇者 — 陈奕迅",
+      "score": 73,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "bo_efYhYU2A": {
+      "title": "Lady Gaga, Bradley Cooper - Shallow (from A Star Is Born) (Official Music Video)",
+      "author": "Lady Gaga",
+      "duration": 217,
+      "lrclibId": 29161685,
+      "match": "Lady Gaga, Bradley Cooper - Shallow (from A Star Is Born) (Official Music Video) — Lady Gaga",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "TQ8WlA2GXbk": {
+      "title": "Official髭男dism - Pretender［Official Video］",
+      "author": "Official髭男dism",
+      "duration": 336,
+      "lrclibId": 34678408,
+      "match": "Official髭男dism - Pretender［Official Video］ — Official髭男dism",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "FE9PszSPfKo": {
+      "title": "黃明志 Ft. 盧巧音【唱廣東歌】(Official Music Video)",
+      "author": "Namewee",
+      "duration": 299,
+      "lrclibId": 8108360,
+      "match": "唱廣東歌 — Namewee",
+      "score": 29,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "N5PwBXNY8jw": {
+      "title": "沖縄の歌姫2人の透き通る癒しボイス『三線の花 / BEGIN』沖縄方言で歌ったら、なんだか懐かしい気持ちになった！Nanaironote feat. 田福真美 & 石嶺愛莉【4KMV】",
+      "author": "Nanaironote",
+      "duration": 313,
+      "lrclibId": 14584819,
+      "match": "三線の花 — BEGIN",
+      "score": 94,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "MiE0tzBj8ko": {
+      "title": "【涙腺崩壊】話題の歌声を聞いた瞬間、鳥肌が半端なかった!! たしかなこと / 小田和正（Covered By  和佳奈）",
+      "author": "MOTCHAN NO HEYA - もっちゃんの部屋 -",
+      "duration": 282,
+      "lrclibId": null,
+      "match": null,
+      "score": 0,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "aR-KAldshAE": {
+      "title": "Warriors | Season 2020 Cinematic - League of Legends (ft. 2WEI and Edda Hayes)",
+      "author": "League of Legends",
+      "duration": 202,
+      "lrclibId": 25331223,
+      "match": "Warriors — League of Legends, 2WEI and Edda Hayes",
+      "score": 78,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "AF6awERK5pY": {
+      "title": "Warriors (2014)+Warriors (2020) Cinematic | Imagine Dragons & 2WEI & Edda Hayes | League of Legends",
+      "author": "Mamu",
+      "duration": 187,
+      "lrclibId": 32408045,
+      "match": "Warriors — Tommee Profitt, Steven Malcolm",
+      "score": 78,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "WRZS51lXqmQ": {
+      "title": "First Love / 宇多田ヒカル covered by May J.",
+      "author": "May J.",
+      "duration": 301,
+      "lrclibId": 23896259,
+      "match": "From the bottom of my broken heart /  Britney Spears — First Love",
+      "score": 32,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "hLQl3WQQoQ0": {
+      "title": "Adele - Someone Like You (Official Music Video)",
+      "author": "Adele",
+      "duration": 285,
+      "lrclibId": 33610148,
+      "match": "Adele - Someone Like You — Adele",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "4RojlDwD07I": {
+      "title": "Martin Hurkens - You Raise me Up (L1 TV, www.L1.nl)",
+      "author": "L1",
+      "duration": 276,
+      "lrclibId": 9051143,
+      "match": "You Raise Me Up — Riccardo Polidoro",
+      "score": 52,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "aJxrX42WcjQ": {
+      "title": "Josh Groban - You Raise Me Up (Official Music Video) [HD Remaster]",
+      "author": "Josh Groban",
+      "duration": 291,
+      "lrclibId": 16798339,
+      "match": "Josh Groban - You Raise Me Up (Official Music Video) [HD Remaster] — Josh Groban",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "D8rlcLH0pqk": {
+      "title": "Anson Seabra - Peter Pan Was Right (Official Lyric Video)",
+      "author": "Anson Seabra",
+      "duration": 193,
+      "lrclibId": 31336918,
+      "match": "Anson Seabra - Peter Pan Was Right — Anson Seabra",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "Oa_RSwwpPaA": {
+      "title": "Benson Boone - Beautiful Things (Official Music Video)",
+      "author": "Benson Boone",
+      "duration": 193,
+      "lrclibId": 33630399,
+      "match": "Benson Boone - Beautiful Things — Benson Boone",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "YQHsXMglC9A": {
+      "title": "Adele - Hello (Official Music Video)",
+      "author": "Adele",
+      "duration": 367,
+      "lrclibId": 38877000,
+      "match": "Adele - Hello — Adele",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "rYEDA3JcQqw": {
+      "title": "Adele - Rolling in the Deep (Official Music Video)",
+      "author": "Adele",
+      "duration": 234,
+      "lrclibId": 33538839,
+      "match": "Adele - Rolling in the Deep — Adele",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "czI0VtKsvFM": {
+      "title": "【和訳付き】Louis Armstrong - What a wonderful world",
+      "author": "モノクロ",
+      "duration": 139,
+      "lrclibId": 20077233,
+      "match": "What A Wonderful World — Louis Armstrong",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "1q82twrdr0U": {
+      "title": "Les Misérables | Do You Hear the People Sing?",
+      "author": "Universal Pictures",
+      "duration": 142,
+      "lrclibId": 26265449,
+      "match": "Do You Hear The People Sing? — Les Misérables",
+      "score": 88,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "F2RnxZnubCM": {
+      "title": "Titanic • My Heart Will Go On • Celine Dion",
+      "author": "HD Film Tributes",
+      "duration": 284,
+      "lrclibId": 29768855,
+      "match": "My Heart Will Go On — Celine Dion",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "A_MjCqQoLLA": {
+      "title": "The Beatles - The Beatles - Hey Jude (Official Music Video) [Remastered 2015]",
+      "author": "The Beatles",
+      "duration": 490,
+      "lrclibId": 31629012,
+      "match": "The Beatles - hey jude — The Beatles",
+      "score": 35,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "fJ9rUzIMcZQ": {
+      "title": "Queen – Bohemian Rhapsody (Official Video Remastered)",
+      "author": "Queen Official",
+      "duration": 360,
+      "lrclibId": 30183927,
+      "match": "Queen – Bohemian Rhapsody (Official Video Remastered) — Video",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "S_E2EHVxNAE": {
+      "title": "Richard Marx - Right Here Waiting (Official Music Video)",
+      "author": "Richard Marx",
+      "duration": 263,
+      "lrclibId": 8191101,
+      "match": "Richard Marx - Right Here Waiting (Official Music Video) — Richard Marx",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "izGwDsrQ1eQ": {
+      "title": "George Michael - Careless Whisper (Official Video)",
+      "author": "George Michael",
+      "duration": 301,
+      "lrclibId": 37928416,
+      "match": "George Michael - Careless Whisper (Official Video) — George Michael",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "iyLdoQGBchQ": {
+      "title": "Kaoma - Lambada (Official Video) 1989 HD",
+      "author": "Club Music 80",
+      "duration": 207,
+      "lrclibId": 17683551,
+      "match": "Lambada (Official Video) 1989 HD — Kaoma",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "zvCBSSwgtg4": {
+      "title": "The Lumineers - Ho Hey (Official Video)",
+      "author": "The Lumineers",
+      "duration": 162,
+      "lrclibId": 6674737,
+      "match": "The Lumineers - Ho Hey (Official Video) — The Lumineers",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "RBumgq5yVrA": {
+      "title": "Passenger | Let Her Go (Official Video)",
+      "author": "Passenger",
+      "duration": 255,
+      "lrclibId": 6412164,
+      "match": "Passenger | Let Her Go (Official Video) — Passenger",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "CjxugyZCfuw": {
+      "title": "The Greatest Showman Cast - This Is Me (Official Lyric Video)",
+      "author": "Atlantic Records",
+      "duration": 229,
+      "lrclibId": 4227593,
+      "match": "This Is Me — The Greatest Showman Cast",
+      "score": 86,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "pSQk-4fddDI": {
+      "title": "The Greatest Showman Cast - A Million Dreams (Official Audio)",
+      "author": "Atlantic Records",
+      "duration": 270,
+      "lrclibId": 33903635,
+      "match": "A Million Dreams — Ziv Zaifman",
+      "score": 80,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "NyVYXRD1Ans": {
+      "title": "The Greatest Showman Cast - The Greatest Show (Official Audio)",
+      "author": "Atlantic Records",
+      "duration": 303,
+      "lrclibId": 4227448,
+      "match": "The Greatest Show — The Greatest Showman Cast",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "aNzCDt2eidg": {
+      "title": "Birdy - Skinny Love (Official Music Video)",
+      "author": "Birdy",
+      "duration": 214,
+      "lrclibId": 37729858,
+      "match": "Birdy - Skinny Love — Birdy",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "LKCojXWLNEM": {
+      "title": "Ed Sheeran - I See Fire (Official Music Video) | The Hobbit: The Desolation of Smaug | WaterTower",
+      "author": "WaterTower Music",
+      "duration": 340,
+      "lrclibId": 38752107,
+      "match": "I See Fire — Ed Sheeran",
+      "score": 58,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "u9Dg-g7t2l4": {
+      "title": "Disturbed  - The Sound Of Silence (Official Music Video) [4K UPGRADE]",
+      "author": "Disturbed",
+      "duration": 263,
+      "lrclibId": 6678649,
+      "match": "Disturbed  - The Sound Of Silence (Official Music Video) [4K UPGRADE] — Disturbed",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "8nfhHBJQXOY": {
+      "title": "Bastille, Hans Zimmer - Pompeii MMXXIII",
+      "author": "BASTILLEvideos",
+      "duration": 339,
+      "lrclibId": 3673360,
+      "match": "Pompeii MMXXIII — Bastille/Hans Zimmer",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "-2U0Ivkn2Ds": {
+      "title": "A Great Big World, Christina Aguilera - Say Something (Official Video)",
+      "author": "A Great Big World",
+      "duration": 232,
+      "lrclibId": 25394792,
+      "match": "Say Something (Official Video) — A Great Big World",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "q8ir8rVl2Z4": {
+      "title": "The Last Goodbye - Billy Boyd (Official Music Video) | The Hobbit: The Battle Of The Five Armies",
+      "author": "WaterTower Music",
+      "duration": 262,
+      "lrclibId": 22420413,
+      "match": "The Last Goodbye — Billy Boyd",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "cmSbXsFE3l8": {
+      "title": "Anna Kendrick - Cups (Pitch Perfect’s “When I’m Gone”) (Director's Cut)",
+      "author": "AnnaKendrickVEVO",
+      "duration": 262,
+      "lrclibId": 14715982,
+      "match": "Cups — Anna Kendrick",
+      "score": 94,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "xo1VInw-SKc": {
+      "title": "Rachel Platten - Fight Song (Official Video)",
+      "author": "Rachel Platten",
+      "duration": 206,
+      "lrclibId": 7693208,
+      "match": "Rachel Platten - Fight Song (Official Video) — Rachel Platten",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "OgO2U4quFDk": {
+      "title": "Of Monsters and Men – Dirty Paws (The Secret Life of Walter Mitty)",
+      "author": "gvozdi7",
+      "duration": 261,
+      "lrclibId": 34565053,
+      "match": "Dirty Paws — Of Monsters and Men",
+      "score": 87,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "NucJk8TxyRg": {
+      "title": "José González - Stay Alive",
+      "author": "José González",
+      "duration": 253,
+      "lrclibId": 15594694,
+      "match": "José González - Stay Alive — José González",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "d_HlPboLRL8": {
+      "title": "AURORA - Runaway",
+      "author": "AURORA",
+      "duration": 250,
+      "lrclibId": 41791313,
+      "match": "AURORA - Runaway — AURORA - Runaway",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "uNGmyQ8UbZ8": {
+      "title": "CLANN - I Hold You",
+      "author": "CLANN",
+      "duration": 551,
+      "lrclibId": 8434820,
+      "match": "CLANN - I Hold You — CLANN",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "py60E_EvlcY": {
+      "title": "Skylar Grey - Love The Way You Lie (Live on the Honda Stage at The Peppermint Club)",
+      "author": "Skylar Grey",
+      "duration": 291,
+      "lrclibId": 34321963,
+      "match": "Love The Way You Lie (Live on the Honda Stage at The Peppermint Club) — Skylar Grey",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "rtOvBOTyX00": {
+      "title": "Christina Perri - A Thousand Years [Official Music Video]",
+      "author": "Christina Perri",
+      "duration": 288,
+      "lrclibId": 34559756,
+      "match": "Christina Perri - A Thousand Years — Christina Perri",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "nlcIKh6sBtc": {
+      "title": "Lorde - Royals (US Version)",
+      "author": "Lorde",
+      "duration": 201,
+      "lrclibId": 11930896,
+      "match": "Lorde - Royals (US Version) — Lorde",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "8UVNT4wvIGY": {
+      "title": "Gotye - Somebody That I Used To Know (feat. Kimbra) [Official Music Video]",
+      "author": "Gotye",
+      "duration": 244,
+      "lrclibId": 26345118,
+      "match": "Somebody That I Used To Know (feat. Kimbra) — Gotye",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "2Vv-BfVoq4g": {
+      "title": "Ed Sheeran - Perfect (Official Music Video)",
+      "author": "Ed Sheeran",
+      "duration": 282,
+      "lrclibId": 19853882,
+      "match": "Ed Sheeran - Perfect — Ed Sheeran",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "MoN9ql6Yymw": {
+      "title": "David Kushner - Daylight (Official Music Video)",
+      "author": "David Kushner",
+      "duration": 230,
+      "lrclibId": 33518910,
+      "match": "David Kushner - Daylight — David Kushner",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "V1bFr2SWP1I": {
+      "title": "OFFICIAL Somewhere over the Rainbow - Israel \"IZ\" Kamakawiwoʻole",
+      "author": "Mountain Apple Company Inc",
+      "duration": 228,
+      "lrclibId": 28267152,
+      "match": "Somewhere over the Rainbow — Israel IZ Kamakawiwoʻole",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "rGKfrgqWcv0": {
+      "title": "Mumford & Sons - I Will Wait (Official Music Video)",
+      "author": "Mumford & Sons",
+      "duration": 305,
+      "lrclibId": 21665323,
+      "match": "I Will Wait — Mumford & Sons",
+      "score": 87,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "dzNvk80XY9s": {
+      "title": "\"Saturn\" by Sleeping At Last (Official Music Video)",
+      "author": "Sleeping At Last",
+      "duration": 290,
+      "lrclibId": null,
+      "match": null,
+      "score": 0,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "zABLecsR5UE": {
+      "title": "Lewis Capaldi - Someone You Loved",
+      "author": "Lewis Capaldi",
+      "duration": 186,
+      "lrclibId": 6216472,
+      "match": "Lewis Capaldi - Someone You Loved — Lewis Capaldi",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "LqD1tLekh_U": {
+      "title": "Sia - Elastic Heart (Piano Version - Official Audio)",
+      "author": "Sia",
+      "duration": 252,
+      "lrclibId": 15993305,
+      "match": "Sia - Elastic Heart (Piano Version - Official Audio) — Sia",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "nSDgHBxUbVQ": {
+      "title": "Ed Sheeran - Photograph (Official Music Video)",
+      "author": "Ed Sheeran",
+      "duration": 275,
+      "lrclibId": 36372208,
+      "match": "Ed Sheeran - Photograph — Ed Sheeran",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "NAZwZO-3klM": {
+      "title": "Girl With BEAUTIFUL Voice DUETS With Me | Adele - Someone Like You",
+      "author": "Luke Silva",
+      "duration": 288,
+      "lrclibId": 3879219,
+      "match": "Adele - Someone Like You — Adele",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "lp-EO5I60KA": {
+      "title": "Ed Sheeran - Thinking Out Loud (Official Music Video)",
+      "author": "Ed Sheeran",
+      "duration": 290,
+      "lrclibId": 35832916,
+      "match": "Ed Sheeran - Thinking Out Loud — Ed Sheeran",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "yKNxeF4KMsY": {
+      "title": "Coldplay - Yellow (Official Video)",
+      "author": "Coldplay",
+      "duration": 273,
+      "lrclibId": 25411812,
+      "match": "Coldplay - Yellow (Official Video) — Coldplay",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "V1Pl8CzNzCw": {
+      "title": "Billie Eilish, Khalid - lovely",
+      "author": "Billie Eilish",
+      "duration": 201,
+      "lrclibId": 31448656,
+      "match": "Billie Eilish, Khalid - lovely — Billie Eilish",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "sIaT8Jl2zpI": {
+      "title": "Lauren Daigle - You Say (Official Music Video)",
+      "author": "Lauren Daigle",
+      "duration": 271,
+      "lrclibId": 11055288,
+      "match": "Lauren Daigle - You Say (Official Music Video) — Lauren Daigle",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "mWRsgZuwf_8": {
+      "title": "Imagine Dragons - Demons (Official Music Video)",
+      "author": "ImagineDragons",
+      "duration": 237,
+      "lrclibId": 29573056,
+      "match": "Demons — Imagine Dragons",
+      "score": 96,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "dvgZkm1xWPE": {
+      "title": "Coldplay - Viva La Vida (Official Video)",
+      "author": "Coldplay",
+      "duration": 243,
+      "lrclibId": 33770390,
+      "match": "Coldplay - Viva La Vida — Coldplay",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "IcrbM1l_BoI": {
+      "title": "Avicii - Wake Me Up (Official Video)",
+      "author": "Avicii",
+      "duration": 273,
+      "lrclibId": 9913601,
+      "match": "Avicii - Wake Me Up (Official Video) — Avicii",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "aatr_2MstrI": {
+      "title": "Clean Bandit - Symphony (feat. Zara Larsson) [Official Music Video]",
+      "author": "Clean Bandit",
+      "duration": 246,
+      "lrclibId": 12106269,
+      "match": "Symphony (feat. Zara Larsson) — Clean Bandit, Zara Larsson",
+      "score": 80,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "RzhAS_GnJIc": {
+      "title": "Safe & Sound feat. The Civil Wars (The Hunger Games: Songs From District 12 And Beyond)",
+      "author": "Taylor Swift",
+      "duration": 241,
+      "lrclibId": 23972963,
+      "match": "Safe & Sound (Feat.The Civil Wars) — Taylor Swift",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "bqIxCtEveG8": {
+      "title": "Labrinth - Beneath Your Beautiful (Official Video) ft. Emeli Sandé",
+      "author": "Labrinth",
+      "duration": 268,
+      "lrclibId": 9586024,
+      "match": "Labrinth - Beneath Your Beautiful (Official Video) ft. Emeli Sandé — Labrinth",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "J_ub7Etch2U": {
+      "title": "Sam Smith - Too Good At Goodbyes",
+      "author": "SAM SMITH",
+      "duration": 265,
+      "lrclibId": 6588010,
+      "match": "Sam Smith - Too Good At Goodbyes — SAM SMITH",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "pB-5XG-DbAA": {
+      "title": "Sam Smith - Stay With Me (Official Music Video)",
+      "author": "SAM SMITH",
+      "duration": 210,
+      "lrclibId": 6588025,
+      "match": "Sam Smith - Stay With Me (Official Music Video) — SAM SMITH",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "BiQIc7fG9pA": {
+      "title": "gnash - i hate u, i love u ft. olivia o'brien (music video)",
+      "author": "gnash",
+      "duration": 228,
+      "lrclibId": 30316738,
+      "match": "I Hate U, I Love U — Gnash Feat. Olivia O' Brien",
+      "score": 80,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "50VWOBi0VFs": {
+      "title": "Labrinth - Jealous (Official Video)",
+      "author": "Labrinth",
+      "duration": 287,
+      "lrclibId": 7063956,
+      "match": "Labrinth - Jealous (Official Video) — Labrinth",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "0yW7w8F2TVA": {
+      "title": "James Arthur - Say You Won't Let Go",
+      "author": "James Arthur",
+      "duration": 211,
+      "lrclibId": 12652002,
+      "match": "Say You Won\\'t Let Go — James Arthur",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "60ItHLz5WEA": {
+      "title": "Alan Walker - Faded",
+      "author": "Alan Walker",
+      "duration": 213,
+      "lrclibId": 35310619,
+      "match": "Alan Walker - Faded — Alan Walker",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "bnVUHWCynig": {
+      "title": "Beyoncé - Halo",
+      "author": "Beyoncé",
+      "duration": 225,
+      "lrclibId": 31823670,
+      "match": "Beyoncé - Halo — Beyoncé",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "qu_FSptjRic": {
+      "title": "BEYOND【海闊天空】Music Video (粵) (HD)",
+      "author": "滾石唱片 ROCK RECORDS",
+      "duration": 318,
+      "lrclibId": 18238243,
+      "match": "海闊天空 — Beyond",
+      "score": 82,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "x8ccDb6n5Wg": {
+      "title": "Ben Howard - Old Pine",
+      "author": "Ben Howard",
+      "duration": 334,
+      "lrclibId": 39013941,
+      "match": "Old Pine — Ben Howard",
+      "score": 97,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "oecHq2neweA": {
+      "title": "'Pulaski at Night' - Andrew Bird",
+      "author": "Andrew Bird",
+      "duration": 290,
+      "lrclibId": 378039,
+      "match": "Pulaski at Night — Andrew Bird",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "YXMDUUk21x8": {
+      "title": "拍手歌-原聲合唱團聖彼得大教堂驚艷維也納 \"Kipahpah ima\" by Vox Nativa at St. Peter's Church Vienna",
+      "author": "Vox Nativa Taiwan",
+      "duration": 191,
+      "lrclibId": null,
+      "match": null,
+      "score": 0,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "z9tECKZ60zk": {
+      "title": "sakamoto MerryChristmasMrLawrence 5994i youtube",
+      "author": "commmons",
+      "duration": 353,
+      "lrclibId": null,
+      "match": null,
+      "score": 0,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "UtF6Jej8yb4": {
+      "title": "Avicii - The Nights",
+      "author": "Avicii",
+      "duration": 191,
+      "lrclibId": 33947333,
+      "match": "Avicii - The Nights — Avicii",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "cHHLHGNpCSA": {
+      "title": "Avicii - Waiting For Love",
+      "author": "Avicii",
+      "duration": 231,
+      "lrclibId": 34883529,
+      "match": "Avicii - Waiting For Love — Avicii",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "JGwWNGJdvx8": {
+      "title": "Ed Sheeran - Shape of You (Official Music Video)",
+      "author": "Ed Sheeran",
+      "duration": 264,
+      "lrclibId": 33948487,
+      "match": "Ed Sheeran - Shape of You — Ed Sheeran",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "H7HmzwI67ec": {
+      "title": "Owl City & Carly Rae Jepsen - Good Time",
+      "author": "Owl City",
+      "duration": 208,
+      "lrclibId": 33906229,
+      "match": "Good Time — Owl City",
+      "score": 98,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "Sv6dMFF_yts": {
+      "title": "Fun.: We Are Young ft. Janelle Monáe [OFFICIAL VIDEO]",
+      "author": "Fueled By Ramen和Fun.",
+      "duration": 253,
+      "lrclibId": 8924182,
+      "match": "We Are Young (Ft. Janelle Monáe) — fun.",
+      "score": 88,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "6RLLOEzdxsM": {
+      "title": "Alan Walker - All Falls Down (feat. Noah Cyrus with Digital Farm Animals)",
+      "author": "Alan Walker",
+      "duration": 221,
+      "lrclibId": 34114625,
+      "match": "All Falls Down — Alan Walker",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "7wtfhZwyrcc": {
+      "title": "Imagine Dragons - Believer (Official Music Video)",
+      "author": "ImagineDragons",
+      "duration": 217,
+      "lrclibId": 32287144,
+      "match": "Believer — Imagine Dragons",
+      "score": 98,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "FM7MFYoylVs": {
+      "title": "The Chainsmokers & Coldplay - Something Just Like This (Official Lyric Video)",
+      "author": "The Chainsmokers",
+      "duration": 248,
+      "lrclibId": 38844047,
+      "match": "The Chainsmokers、Coldplay - Something Just Like This — The Chainsmokers、Coldplay - Something Just Like This",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "_AD35YBKye0": {
+      "title": "滄海一聲笑|最好聽的武俠歌曲，加長版，高清，中英字幕 English lyrics|The Best Chinese Song About Swordsman",
+      "author": "西門吹虎",
+      "duration": 463,
+      "lrclibId": null,
+      "match": null,
+      "score": 0,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "rVEMTxg_LrU": {
+      "title": "Jonathan Lee李宗盛 [ 山丘 ] Official Music Video",
+      "author": "相信音樂BinMusic",
+      "duration": 406,
+      "lrclibId": 40313532,
+      "match": "李宗盛-山丘 — 李宗盛",
+      "score": 95,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "e-ORhEE9VVg": {
+      "title": "Taylor Swift - Blank Space",
+      "author": "Taylor Swift",
+      "duration": 273,
+      "lrclibId": 33707914,
+      "match": "Taylor Swift - Blank Space — Taylor Swift",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "gPpZJlE0Ca8": {
+      "title": "伍佰 Wu Bai&China Blue【挪威的森林 Norwegian forest】Official Music Video",
+      "author": "滾石唱片 ROCK RECORDS",
+      "duration": 388,
+      "lrclibId": 16282904,
+      "match": "挪威的森林 Norwegian Forest — 伍佰 & China Blue",
+      "score": 80,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "OPkqtboFFYI": {
+      "title": "伍佰 Wu Bai&China Blue【浪人情歌 Wanderer's love song】Official Music Video",
+      "author": "滾石唱片 ROCK RECORDS",
+      "duration": 271,
+      "lrclibId": 9272236,
+      "match": "浪人情歌 — 伍佰",
+      "score": 94,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "NjTT5_RSkw4": {
+      "title": "朴樹 - 平凡之路 [歌詞字幕][電影《後會無期》主題曲][完整高清音質] The Continent Theme Song - The Ordinary Road (Pu Shu)",
+      "author": "BELLA PING MUSIC CHANNEL",
+      "duration": 303,
+      "lrclibId": 7901921,
+      "match": "平凡之路 — Pu Shu",
+      "score": 94,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "5EV9IdeU3D0": {
+      "title": "Jose Gonzalez 'Step Out' The Secret Life Of Walter Mitty Soundtrack",
+      "author": "Republic Records",
+      "duration": 242,
+      "lrclibId": 7884857,
+      "match": "Step Out — José González",
+      "score": 77,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "ZamXFqrG4D4": {
+      "title": "I Fall",
+      "author": "Victor Lundberg",
+      "duration": 202,
+      "lrclibId": 6921504,
+      "match": "I Fall — Victor Lundberg",
+      "score": 95,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "rI6KKXJ1TUg": {
+      "title": "Summer",
+      "author": "Joe Hisaishi Official",
+      "duration": 385,
+      "lrclibId": null,
+      "match": null,
+      "score": 0,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "7HgJIAUtICU": {
+      "title": "【第75回NHK紅白歌合戦 歌唱曲】踊り子 / Vaundy：MUSIC VIDEO",
+      "author": "Vaundy",
+      "duration": 246,
+      "lrclibId": null,
+      "match": null,
+      "score": 0,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "DwTinTO0o9I": {
+      "title": "GReeeeN - キセキ",
+      "author": "GRe4N BOYZ",
+      "duration": 392,
+      "lrclibId": 29426159,
+      "match": "キセキ - Kiseki — GReeeeN",
+      "score": 60,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "fk4BbF7B29w": {
+      "title": "Adele - Send My Love (To Your New Lover)",
+      "author": "Adele",
+      "duration": 225,
+      "lrclibId": 34425019,
+      "match": "Adele - Send My Love (To Your New Lover) — Adele",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "cr5FkeMj8kU": {
+      "title": "【主題歌MV】 映画『国宝』｜主題歌「Luminance」原摩利彦 feat. 井口 理（King Gnu）",
+      "author": "Sony Music (Japan)",
+      "duration": 279,
+      "lrclibId": 23445851,
+      "match": "Luminance — Marihiko Hara",
+      "score": 79,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "1wvptoN7ZNs": {
+      "title": "好きなように生きればいい - THUNDER ft. GADORO（Prod by HACNAMATADA）",
+      "author": "THUNDER - Japanese Reggae Music",
+      "duration": 277,
+      "lrclibId": 25241964,
+      "match": "好きなように生きればいい (hacnamatada ver) — HACNAMATADA、THUNDER、GADORO",
+      "score": 28,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "wTc3jXDTNBo": {
+      "title": "RADWIMPS - 正解 [Official Music Video]",
+      "author": "RADWIMPS",
+      "duration": 380,
+      "lrclibId": 30567048,
+      "match": "RADWIMPS - 正解 [Official Music Video] — RADWIMPS",
+      "score": 100,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "pAse1VuvcOE": {
+      "title": "盧冠廷 Lowell Lo【一生所愛 Love In A Life Time】電影「齊天大聖西遊記」插曲 Official Lyric Video",
+      "author": "滾石唱片 ROCK RECORDS",
+      "duration": 274,
+      "lrclibId": 8422793,
+      "match": "一生所愛 — Lowell Lo",
+      "score": 94,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    },
+    "FQHHA4SSXtg": {
+      "title": "あいみょん – マリーゴールド【AIMYON BUDOKAN -1995-】",
+      "author": "あいみょん",
+      "duration": 375,
+      "lrclibId": 35821011,
+      "match": "マリーゴールド — Aimyon",
+      "score": 32,
+      "checkedAt": "2026-12-22T07:02:49.546Z"
+    }
+  }
 }
