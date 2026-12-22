@@ -1,0 +1,4 @@
+{
+  "說明": "這裡列出要事前配對歌詞的 YouTube 歌單 ID（網址中 list= 後面那串）。新增後 GitHub Actions 會自動配對。",
+  "playlists": ["PLLEPxbscQETB8qQcaSZS30XrgrNOf1Xig"]
+}

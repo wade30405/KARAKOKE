@@ -1,0 +1,6 @@
+{
+  "name": "karakoke",
+  "private": true,
+  "scripts": { "prematch": "node scripts/prematch.mjs" },
+  "dependencies": { "opencc-js": "1.0.5" }
+}

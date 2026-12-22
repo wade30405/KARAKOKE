@@ -1,0 +1,47 @@
+name: 事前配對歌詞
+
+on:
+  push:
+    branches: [main]
+    paths: [data/playlists.json, data/overrides.json, match.js, scripts/**]
+  schedule:
+    - cron: '17 19 * * *'   # 每天台北時間 03:17
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 全部重新配對
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: prematch
+  cancel-in-progress: false
+
+jobs:
+  match:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: 配對
+        run: node scripts/prematch.mjs
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          FORCE: ${{ inputs.force }}
+      - name: 有變更才提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/matches.json
+          if git diff --cached --quiet; then echo "配對結果沒有變化"; exit 0; fi
+          git commit -m "自動更新歌詞配對表"
+          git pull --rebase origin main
+          git push
