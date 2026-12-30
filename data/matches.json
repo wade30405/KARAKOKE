@@ -1,6 +1,6 @@
 {
   "說明": "由 GitHub Actions 自動產生，請勿手動修改；要修正請改 overrides.json。只存歌詞庫編號，不存歌詞全文。",
-  "updatedAt": "2026-12-29T02:26:25.368Z",
+  "updatedAt": "2026-12-30T00:42:20.689Z",
   "songs": {
     "sJRPPUr1yic": {
       "title": "Arcade Fire - Wake Up (Official Audio)",
@@ -36,7 +36,7 @@
       "lrclibId": 7306807,
       "match": "いつも何度でも — Meja",
       "score": 37,
-      "checkedAt": "2026-12-22T07:02:49.546Z"
+      "checkedAt": "2026-12-30T00:42:20.689Z"
     },
     "-6w_opp7Doo": {
       "title": "『竜とそばかすの姫』Belle MVメドレー",
@@ -45,7 +45,7 @@
       "lrclibId": 12316931,
       "match": "心のそばに — Belle",
       "score": 48,
-      "checkedAt": "2026-12-22T07:02:49.546Z"
+      "checkedAt": "2026-12-30T00:42:20.689Z"
     },
     "xd3yDOcAW1Y": {
       "title": "鳥肌立つほど素敵！女子アカペラ映像",
@@ -54,7 +54,7 @@
       "lrclibId": null,
       "match": null,
       "score": 0,
-      "checkedAt": "2026-12-22T07:02:49.546Z"
+      "checkedAt": "2026-12-30T00:42:20.689Z"
     },
     "Pu7-fcWOwSQ": {
       "title": "【鳥肌注意】サビのアレンジがやばい！！ジブリの名曲「君をのせて」",
@@ -63,7 +63,7 @@
       "lrclibId": 8145389,
       "match": "君をのせて — ELISA",
       "score": 35,
-      "checkedAt": "2026-12-22T07:02:49.546Z"
+      "checkedAt": "2026-12-30T00:42:20.689Z"
     },
     "uo3pN3gcA8s": {
       "title": "日本東京街頭日語版《海闊天空》，女孩開始不知道他是中國人，後來一唱粵語直接淚奔 超好聽Live",
@@ -90,7 +90,7 @@
       "lrclibId": 34953155,
       "match": "僕が死のうと思ったのは — 中島美嘉",
       "score": 35,
-      "checkedAt": "2026-12-22T07:02:49.546Z"
+      "checkedAt": "2026-12-30T00:42:20.689Z"
     },
     "ZjJ-_rzTPwE": {
       "title": "硬核演唱！《銀の龍の背に乗って》“来！起飞吧”",
@@ -135,7 +135,7 @@
       "lrclibId": 8108360,
       "match": "唱廣東歌 — Namewee",
       "score": 29,
-      "checkedAt": "2026-12-22T07:02:49.546Z"
+      "checkedAt": "2026-12-30T00:42:20.689Z"
     },
     "N5PwBXNY8jw": {
       "title": "沖縄の歌姫2人の透き通る癒しボイス『三線の花 / BEGIN』沖縄方言で歌ったら、なんだか懐かしい気持ちになった！Nanaironote feat. 田福真美 & 石嶺愛莉【4KMV】",
@@ -153,7 +153,7 @@
       "lrclibId": null,
       "match": null,
       "score": 0,
-      "checkedAt": "2026-12-22T07:02:49.546Z"
+      "checkedAt": "2026-12-30T00:42:20.689Z"
     },
     "aR-KAldshAE": {
       "title": "Warriors | Season 2020 Cinematic - League of Legends (ft. 2WEI and Edda Hayes)",
@@ -180,7 +180,7 @@
       "lrclibId": 23896259,
       "match": "From the bottom of my broken heart /  Britney Spears — First Love",
       "score": 32,
-      "checkedAt": "2026-12-22T07:02:49.546Z"
+      "checkedAt": "2026-12-30T00:42:20.689Z"
     },
     "hLQl3WQQoQ0": {
       "title": "Adele - Someone Like You (Official Music Video)",
@@ -279,7 +279,7 @@
       "lrclibId": 31629012,
       "match": "The Beatles - hey jude — The Beatles",
       "score": 35,
-      "checkedAt": "2026-12-22T07:02:49.546Z"
+      "checkedAt": "2026-12-30T00:42:20.689Z"
     },
     "fJ9rUzIMcZQ": {
       "title": "Queen – Bohemian Rhapsody (Official Video Remastered)",
@@ -549,7 +549,7 @@
       "lrclibId": null,
       "match": null,
       "score": 0,
-      "checkedAt": "2026-12-22T07:02:49.546Z"
+      "checkedAt": "2026-12-30T00:42:20.689Z"
     },
     "zABLecsR5UE": {
       "title": "Lewis Capaldi - Someone You Loved",
@@ -774,7 +774,7 @@
       "lrclibId": null,
       "match": null,
       "score": 0,
-      "checkedAt": "2026-12-22T07:02:49.546Z"
+      "checkedAt": "2026-12-30T00:42:20.689Z"
     },
     "z9tECKZ60zk": {
       "title": "Merry Christmas Mr. Lawrence / Ryuichi Sakamoto - From Ryuichi Sakamoto: Playing the Piano 2022",
@@ -864,7 +864,7 @@
       "lrclibId": null,
       "match": null,
       "score": 0,
-      "checkedAt": "2026-12-22T07:02:49.546Z"
+      "checkedAt": "2026-12-30T00:42:20.689Z"
     },
     "rVEMTxg_LrU": {
       "title": "Jonathan Lee李宗盛 [ 山丘 ] Official Music Video",
@@ -936,7 +936,7 @@
       "lrclibId": null,
       "match": null,
       "score": 0,
-      "checkedAt": "2026-12-22T07:02:49.546Z"
+      "checkedAt": "2026-12-30T00:42:20.689Z"
     },
     "7HgJIAUtICU": {
       "title": "【第75回NHK紅白歌合戦 歌唱曲】踊り子 / Vaundy：MUSIC VIDEO",
@@ -945,7 +945,7 @@
       "lrclibId": null,
       "match": null,
       "score": 0,
-      "checkedAt": "2026-12-22T07:02:49.546Z"
+      "checkedAt": "2026-12-30T00:42:20.689Z"
     },
     "DwTinTO0o9I": {
       "title": "GReeeeN - キセキ",
@@ -981,7 +981,7 @@
       "lrclibId": 25241964,
       "match": "好きなように生きればいい (hacnamatada ver) — HACNAMATADA、THUNDER、GADORO",
       "score": 28,
-      "checkedAt": "2026-12-22T07:02:49.546Z"
+      "checkedAt": "2026-12-30T00:42:20.689Z"
     },
     "wTc3jXDTNBo": {
       "title": "RADWIMPS - 正解 [Official Music Video]",
@@ -1008,7 +1008,7 @@
       "lrclibId": 35821011,
       "match": "マリーゴールド — Aimyon",
       "score": 32,
-      "checkedAt": "2026-12-22T07:02:49.546Z"
+      "checkedAt": "2026-12-30T00:42:20.689Z"
     }
   }
 }
