@@ -1,6 +1,6 @@
 {
   "說明": "由 GitHub Actions 自動產生，請勿手動修改；要修正請改 overrides.json。只存歌詞庫編號，不存歌詞全文。",
-  "updatedAt": "2027-01-01T00:41:22.144Z",
+  "updatedAt": "2027-01-02T00:45:03.111Z",
   "songs": {
     "sJRPPUr1yic": {
       "title": "Arcade Fire - Wake Up (Official Audio)",
@@ -783,7 +783,7 @@
       "lrclibId": null,
       "match": null,
       "score": 0,
-      "checkedAt": "2026-12-25T23:26:54.561Z"
+      "checkedAt": "2027-01-02T00:45:03.111Z"
     },
     "UtF6Jej8yb4": {
       "title": "Avicii - The Nights",
